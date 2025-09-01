@@ -1,0 +1,113 @@
+/*Cores principais*/
+:root {
+    --primaria: #2a7ae2;
+    --primaria-escura: #1d5cb5;
+    --fundo: #f0f4f8;
+    --borda: #d9dde3;
+    --texto: #333;
+  }
+  
+  * { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+  }
+  
+  /*Cabeçalho*/
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    padding: 24px 16px;
+    background: white;
+    border-bottom: 1px solid var(--borda);
+  }
+  
+  h1 {
+    margin: 0 0 12px;
+    color: var(--primaria);
+  }
+  
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .menu a {
+    color: var(--primaria);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 8px;
+  }
+  
+  .menu a:hover {
+    background: #eaf2ff;  /*Link se destaca ao passar o mouse*/
+  }
+  
+  /*Conteúdo*/
+  main {
+    max-width: 980px;
+    margin: 160px auto 24px;
+    padding: 0 16px 32px;
+  }
+  
+  h2 {
+    color: var(--primaria);
+  }
+  
+  p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  
+  ul li {
+    margin-bottom: 8px;
+  }
+  
+/*Formulário*/
+  form {
+    display: grid;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  
+  input, textarea {
+    padding: 10px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: white;
+  }
+  
+  button {
+    width: fit-content;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primaria);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    background: var(--primaria-escura); /*Cor do botão muda ao passar o mouse*/
+  }
+  
+  /*Rodapé*/
+  footer {
+    padding: 16px;
+    border-top: 1px solid var(--borda);
+    background: white;
+  }
+  #rodape {
+    text-align: center;
+  }
+  
